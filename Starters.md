@@ -1,4 +1,4 @@
-anelk-var 
+by anelk-var. 
 
 The first thing should be to get an map of India where you can plot numbers by their state codes.
 The following youtube video shows how to use svg images in Python to plot what you want.
