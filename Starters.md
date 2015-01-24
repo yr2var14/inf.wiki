@@ -6,3 +6,4 @@ The following youtube video shows how to use svg images in Python to plot what y
 
 You can get svg map from wiki. Get this working first!
 And then you could start looking into improving things by adding other features from either d3 or bokeh.
+anelk-var 24Jan.
