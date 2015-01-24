@@ -1,3 +1,4 @@
+anelk-var 
 The first thing should be to get an map of India where you can plot numbers by their state codes.
 The following youtube video shows how to use svg images in Python to plot what you want.
 
@@ -6,4 +7,5 @@ The following youtube video shows how to use svg images in Python to plot what y
 
 You can get svg map from wiki. Get this working first!
 And then you could start looking into improving things by adding other features from either d3 or bokeh.
-anelk-var 24Jan.
+
+24Jan.
